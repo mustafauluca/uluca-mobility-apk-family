@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-family-apk:
-    runs-on: ubuntu-latesta
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Set up JDK 17
